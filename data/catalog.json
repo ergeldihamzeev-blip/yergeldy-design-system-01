@@ -1,0 +1,4251 @@
+[
+  {
+    "id": "1:22",
+    "name": "menu_vertical",
+    "properties": [
+      {
+        "property": "Chevron",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      {
+        "property": "Icon",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "Default",
+          "Hover",
+          "focused",
+          "pressed",
+          "Disabled",
+          "Active"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:23",
+        "props": {
+          "State": "Default",
+          "Icon": "on",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:27",
+        "props": {
+          "State": "Active",
+          "Icon": "on",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:31",
+        "props": {
+          "State": "Default",
+          "Icon": "on",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:35",
+        "props": {
+          "State": "Active",
+          "Icon": "on",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:39",
+        "props": {
+          "State": "Default",
+          "Icon": "off",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:43",
+        "props": {
+          "State": "Active",
+          "Icon": "off",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:47",
+        "props": {
+          "State": "Default",
+          "Icon": "off",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:51",
+        "props": {
+          "State": "Active",
+          "Icon": "off",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:55",
+        "props": {
+          "State": "Hover",
+          "Icon": "on",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:59",
+        "props": {
+          "State": "Hover",
+          "Icon": "on",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:63",
+        "props": {
+          "State": "Hover",
+          "Icon": "off",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:67",
+        "props": {
+          "State": "Hover",
+          "Icon": "off",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:71",
+        "props": {
+          "State": "focused",
+          "Icon": "on",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:75",
+        "props": {
+          "State": "focused",
+          "Icon": "on",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:79",
+        "props": {
+          "State": "focused",
+          "Icon": "off",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:83",
+        "props": {
+          "State": "focused",
+          "Icon": "off",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:87",
+        "props": {
+          "State": "pressed",
+          "Icon": "on",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:91",
+        "props": {
+          "State": "pressed",
+          "Icon": "on",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:95",
+        "props": {
+          "State": "pressed",
+          "Icon": "off",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:99",
+        "props": {
+          "State": "pressed",
+          "Icon": "off",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:103",
+        "props": {
+          "State": "Disabled",
+          "Icon": "on",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:107",
+        "props": {
+          "State": "Disabled",
+          "Icon": "on",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:111",
+        "props": {
+          "State": "Disabled",
+          "Icon": "off",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:115",
+        "props": {
+          "State": "Disabled",
+          "Icon": "off",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:121",
+    "name": "Menu_vertical_inner",
+    "properties": [
+      {
+        "property": "Chevron",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "active",
+          "default",
+          "disabled",
+          "focused",
+          "hover",
+          "pressed"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:122",
+        "props": {
+          "State": "default",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:126",
+        "props": {
+          "State": "default",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:129",
+        "props": {
+          "State": "hover",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:133",
+        "props": {
+          "State": "hover",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:136",
+        "props": {
+          "State": "focused",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:140",
+        "props": {
+          "State": "focused",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:143",
+        "props": {
+          "State": "pressed",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:147",
+        "props": {
+          "State": "pressed",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:150",
+        "props": {
+          "State": "disabled",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:154",
+        "props": {
+          "State": "disabled",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:157",
+        "props": {
+          "State": "active",
+          "Chevron": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:161",
+        "props": {
+          "State": "active",
+          "Chevron": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 36
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:3172",
+    "name": "Button",
+    "properties": [
+      {
+        "property": "Content",
+        "values": [
+          "icon",
+          "text_icon",
+          "text"
+        ]
+      },
+      {
+        "property": "Size",
+        "values": [
+          "large",
+          "normal"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focused",
+          "hover",
+          "pressed"
+        ]
+      },
+      {
+        "property": "Type",
+        "values": [
+          "outline",
+          "primary",
+          "secondary",
+          "text_btn"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:3173",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "default"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3175",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3177",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3179",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3181",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3183",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "default"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3186",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3189",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3192",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3195",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3198",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "default"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3201",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3204",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3207",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3210",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "primary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3213",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "primary",
+          "State": "default"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3215",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "primary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3217",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "primary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3219",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "primary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3221",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "primary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3223",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "default"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3226",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3229",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3232",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3235",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3238",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "default"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3241",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3244",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3247",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3250",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "primary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3253",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "default"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3255",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3257",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3259",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3261",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3263",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "default"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3266",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3269",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3272",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3275",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3278",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "default"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3281",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3284",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3287",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3290",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "secondary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3293",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "default"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3295",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "hover"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3297",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3299",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3301",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "focused"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3303",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "default"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3306",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "hover"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3309",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3312",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3315",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "focused"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3318",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "default"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3321",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "hover"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3324",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3327",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3330",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "outline",
+          "State": "focused"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3333",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "default"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3335",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "hover"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3337",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3339",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3341",
+        "props": {
+          "Content": "text",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "focused"
+        },
+        "size": {
+          "x": 77,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3343",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "default"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3346",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "hover"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3349",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3352",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3355",
+        "props": {
+          "Content": "text_icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "focused"
+        },
+        "size": {
+          "x": 97,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3358",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "default"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3361",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "hover"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3364",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3367",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3370",
+        "props": {
+          "Content": "icon",
+          "Size": "normal",
+          "Type": "text_btn",
+          "State": "focused"
+        },
+        "size": {
+          "x": 36,
+          "y": 36
+        }
+      },
+      {
+        "id": "1:3373",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "default"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3375",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3377",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3379",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3381",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3383",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "default"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3386",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3389",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3392",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3395",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3398",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "default"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3401",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "hover"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3404",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3407",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3410",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "secondary",
+          "State": "focused"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3413",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "outline",
+          "State": "default"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3415",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "outline",
+          "State": "hover"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3417",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "outline",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3419",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "outline",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3421",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "outline",
+          "State": "focused"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3423",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "default"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3426",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "hover"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3429",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3432",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3435",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "focused"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3438",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "default"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3441",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "hover"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3444",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3447",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3450",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "outline",
+          "State": "focused"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3453",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "default"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3455",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "hover"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3457",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3459",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3461",
+        "props": {
+          "Content": "text",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "focused"
+        },
+        "size": {
+          "x": 83,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3463",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "default"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3466",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "hover"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3469",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3472",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3475",
+        "props": {
+          "Content": "text_icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "focused"
+        },
+        "size": {
+          "x": 107,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3478",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "default"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3481",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "hover"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3484",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "pressed"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3487",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "disabled"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      },
+      {
+        "id": "1:3490",
+        "props": {
+          "Content": "icon",
+          "Size": "large",
+          "Type": "text_btn",
+          "State": "focused"
+        },
+        "size": {
+          "x": 40,
+          "y": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:3785",
+    "name": "Checkbox",
+    "properties": [
+      {
+        "property": "Label",
+        "values": [
+          "off",
+          "on"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focused",
+          "hover"
+        ]
+      },
+      {
+        "property": "Status",
+        "values": [
+          "inactive",
+          "active",
+          "Indeterminate"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:3786",
+        "props": {
+          "Status": "inactive",
+          "State": "default",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3790",
+        "props": {
+          "Status": "active",
+          "State": "default",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3795",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "default",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3801",
+        "props": {
+          "Status": "active",
+          "State": "default",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3806",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "default",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3812",
+        "props": {
+          "Status": "inactive",
+          "State": "default",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3816",
+        "props": {
+          "Status": "inactive",
+          "State": "hover",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3820",
+        "props": {
+          "Status": "active",
+          "State": "hover",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3825",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "hover",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3831",
+        "props": {
+          "Status": "active",
+          "State": "hover",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3836",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "hover",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3842",
+        "props": {
+          "Status": "inactive",
+          "State": "hover",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3846",
+        "props": {
+          "Status": "inactive",
+          "State": "focused",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3850",
+        "props": {
+          "Status": "active",
+          "State": "focused",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3855",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "focused",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3861",
+        "props": {
+          "Status": "active",
+          "State": "focused",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3866",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "focused",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3872",
+        "props": {
+          "Status": "inactive",
+          "State": "focused",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3876",
+        "props": {
+          "Status": "inactive",
+          "State": "disabled",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3880",
+        "props": {
+          "Status": "active",
+          "State": "disabled",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3885",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "disabled",
+          "Label": "on"
+        },
+        "size": {
+          "x": 66,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3891",
+        "props": {
+          "Status": "active",
+          "State": "disabled",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3896",
+        "props": {
+          "Status": "Indeterminate",
+          "State": "disabled",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3902",
+        "props": {
+          "Status": "inactive",
+          "State": "disabled",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:3906",
+    "name": "Radio",
+    "properties": [
+      {
+        "property": "Label",
+        "values": [
+          "off"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focused",
+          "hovered"
+        ]
+      },
+      {
+        "property": "Status",
+        "values": [
+          "active",
+          "inactive"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:3907",
+        "props": {
+          "Status": "inactive",
+          "State": "default",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3911",
+        "props": {
+          "Status": "active",
+          "State": "default",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3914",
+        "props": {
+          "Status": "inactive",
+          "State": "hovered",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3918",
+        "props": {
+          "Status": "inactive",
+          "State": "focused",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3922",
+        "props": {
+          "Status": "inactive",
+          "State": "disabled",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3926",
+        "props": {
+          "Status": "active",
+          "State": "hovered",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3929",
+        "props": {
+          "Status": "active",
+          "State": "focused",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3932",
+        "props": {
+          "Status": "active",
+          "State": "disabled",
+          "Label": "off"
+        },
+        "size": {
+          "x": 20,
+          "y": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:3935",
+    "name": "Radio",
+    "properties": [
+      {
+        "property": "Label",
+        "values": [
+          "on"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focused",
+          "hovered"
+        ]
+      },
+      {
+        "property": "Status",
+        "values": [
+          "active",
+          "inactive"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:3936",
+        "props": {
+          "Status": "inactive",
+          "State": "default",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3939",
+        "props": {
+          "Status": "active",
+          "State": "default",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3943",
+        "props": {
+          "Status": "inactive",
+          "State": "focused",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3946",
+        "props": {
+          "Status": "active",
+          "State": "focused",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3950",
+        "props": {
+          "Status": "inactive",
+          "State": "disabled",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3953",
+        "props": {
+          "Status": "active",
+          "State": "disabled",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3957",
+        "props": {
+          "Status": "inactive",
+          "State": "hovered",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:3960",
+        "props": {
+          "Status": "active",
+          "State": "hovered",
+          "Label": "on"
+        },
+        "size": {
+          "x": 64,
+          "y": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4049",
+    "name": "Switch",
+    "properties": [
+      {
+        "property": "Label",
+        "values": [
+          "off"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "hover",
+          "focused",
+          "disabled"
+        ]
+      },
+      {
+        "property": "Status",
+        "values": [
+          "inactive",
+          "active"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4050",
+        "props": {
+          "Status": "inactive",
+          "State": "default",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      },
+      {
+        "id": "1:4053",
+        "props": {
+          "Status": "inactive",
+          "State": "disabled",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      },
+      {
+        "id": "1:4056",
+        "props": {
+          "Status": "inactive",
+          "State": "hover",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      },
+      {
+        "id": "1:4059",
+        "props": {
+          "Status": "inactive",
+          "State": "focused",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      },
+      {
+        "id": "1:4062",
+        "props": {
+          "Status": "active",
+          "State": "default",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      },
+      {
+        "id": "1:4065",
+        "props": {
+          "Status": "active",
+          "State": "hover",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      },
+      {
+        "id": "1:4068",
+        "props": {
+          "Status": "active",
+          "State": "disabled",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      },
+      {
+        "id": "1:4071",
+        "props": {
+          "Status": "active",
+          "State": "focused",
+          "Label": "off"
+        },
+        "size": {
+          "x": 28,
+          "y": 16
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4074",
+    "name": "Switch_label",
+    "properties": [
+      {
+        "property": "Active",
+        "values": [
+          "off",
+          "on"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focus",
+          "hover"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4075",
+        "props": {
+          "State": "default",
+          "Active": "on"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:4078",
+        "props": {
+          "State": "default",
+          "Active": "off"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:4081",
+        "props": {
+          "State": "hover",
+          "Active": "off"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:4084",
+        "props": {
+          "State": "focus",
+          "Active": "off"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:4087",
+        "props": {
+          "State": "disabled",
+          "Active": "off"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:4090",
+        "props": {
+          "State": "hover",
+          "Active": "on"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:4093",
+        "props": {
+          "State": "focus",
+          "Active": "on"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      },
+      {
+        "id": "1:4096",
+        "props": {
+          "State": "disabled",
+          "Active": "on"
+        },
+        "size": {
+          "x": 72,
+          "y": 20
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4125",
+    "name": "Textarea",
+    "properties": [
+      {
+        "property": "Helper text",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      {
+        "property": "Label",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      {
+        "property": "Property 1",
+        "values": [
+          "default",
+          "disabled",
+          "filled",
+          "focused",
+          "hover"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4126",
+        "props": {
+          "Property 1": "default",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4136",
+        "props": {
+          "Property 1": "default",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4146",
+        "props": {
+          "Property 1": "default",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4156",
+        "props": {
+          "Property 1": "default",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4166",
+        "props": {
+          "Property 1": "hover",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4176",
+        "props": {
+          "Property 1": "hover",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4186",
+        "props": {
+          "Property 1": "hover",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4196",
+        "props": {
+          "Property 1": "hover",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4206",
+        "props": {
+          "Property 1": "focused",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4216",
+        "props": {
+          "Property 1": "focused",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4226",
+        "props": {
+          "Property 1": "focused",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4236",
+        "props": {
+          "Property 1": "focused",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4246",
+        "props": {
+          "Property 1": "filled",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4256",
+        "props": {
+          "Property 1": "filled",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4266",
+        "props": {
+          "Property 1": "filled",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4276",
+        "props": {
+          "Property 1": "filled",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4286",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4296",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4306",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4316",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4334",
+    "name": "Select item",
+    "properties": [
+      {
+        "property": "Icon",
+        "values": [
+          "off",
+          "on"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focused",
+          "hover",
+          "pressed",
+          "selected"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4335",
+        "props": {
+          "State": "default",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4338",
+        "props": {
+          "State": "default",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4340",
+        "props": {
+          "State": "hover",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4343",
+        "props": {
+          "State": "hover",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4345",
+        "props": {
+          "State": "focused",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4348",
+        "props": {
+          "State": "focused",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4350",
+        "props": {
+          "State": "pressed",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 99,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4353",
+        "props": {
+          "State": "pressed",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 75,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4355",
+        "props": {
+          "State": "disabled",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4358",
+        "props": {
+          "State": "selected",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 115,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4363",
+        "props": {
+          "State": "disabled",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4365",
+        "props": {
+          "State": "selected",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 91,
+          "y": 32
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4380",
+    "name": "Select",
+    "properties": [
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "filled",
+          "hover",
+          "focused",
+          "disabled"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4381",
+        "props": {
+          "State": "default"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4384",
+        "props": {
+          "State": "hover"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4387",
+        "props": {
+          "State": "focused"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4390",
+        "props": {
+          "State": "filled"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4393",
+        "props": {
+          "State": "disabled"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4396",
+    "name": "Select_Label",
+    "properties": [
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "filled",
+          "focused",
+          "hover"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4397",
+        "props": {
+          "State": "default"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4402",
+        "props": {
+          "State": "hover"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4407",
+        "props": {
+          "State": "focused"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4412",
+        "props": {
+          "State": "filled"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4417",
+        "props": {
+          "State": "disabled"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4422",
+    "name": "Select item",
+    "properties": [
+      {
+        "property": "Icon",
+        "values": [
+          "off",
+          "on"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focused",
+          "hover",
+          "pressed",
+          "selected"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4423",
+        "props": {
+          "State": "default",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4426",
+        "props": {
+          "State": "default",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4428",
+        "props": {
+          "State": "hover",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4431",
+        "props": {
+          "State": "hover",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4433",
+        "props": {
+          "State": "focused",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4436",
+        "props": {
+          "State": "focused",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4438",
+        "props": {
+          "State": "pressed",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 99,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4441",
+        "props": {
+          "State": "pressed",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 75,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4443",
+        "props": {
+          "State": "disabled",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4446",
+        "props": {
+          "State": "selected",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 115,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4451",
+        "props": {
+          "State": "disabled",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4453",
+        "props": {
+          "State": "selected",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 91,
+          "y": 32
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4561",
+    "name": "Rating",
+    "properties": [
+      {
+        "property": "Stars",
+        "values": [
+          "1 stars",
+          "2 stars",
+          "3 stars",
+          "4 stars",
+          "5 stars"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4562",
+        "props": {
+          "Stars": "5 stars"
+        },
+        "size": {
+          "x": 184,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4568",
+        "props": {
+          "Stars": "4 stars"
+        },
+        "size": {
+          "x": 184,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4574",
+        "props": {
+          "Stars": "3 stars"
+        },
+        "size": {
+          "x": 184,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4580",
+        "props": {
+          "Stars": "2 stars"
+        },
+        "size": {
+          "x": 184,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4586",
+        "props": {
+          "Stars": "1 stars"
+        },
+        "size": {
+          "x": 184,
+          "y": 32
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4729",
+    "name": "Textarea",
+    "properties": [
+      {
+        "property": "Helper text",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      {
+        "property": "Label",
+        "values": [
+          "on",
+          "off"
+        ]
+      },
+      {
+        "property": "Property 1",
+        "values": [
+          "default",
+          "disabled",
+          "filled",
+          "focused",
+          "hover"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4730",
+        "props": {
+          "Property 1": "default",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4740",
+        "props": {
+          "Property 1": "default",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4750",
+        "props": {
+          "Property 1": "default",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4760",
+        "props": {
+          "Property 1": "default",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4770",
+        "props": {
+          "Property 1": "hover",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4780",
+        "props": {
+          "Property 1": "hover",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4790",
+        "props": {
+          "Property 1": "hover",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4800",
+        "props": {
+          "Property 1": "hover",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4810",
+        "props": {
+          "Property 1": "focused",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4820",
+        "props": {
+          "Property 1": "focused",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4830",
+        "props": {
+          "Property 1": "focused",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4840",
+        "props": {
+          "Property 1": "focused",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4850",
+        "props": {
+          "Property 1": "filled",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4860",
+        "props": {
+          "Property 1": "filled",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4870",
+        "props": {
+          "Property 1": "filled",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4880",
+        "props": {
+          "Property 1": "filled",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      },
+      {
+        "id": "1:4890",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "on",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 122
+        }
+      },
+      {
+        "id": "1:4900",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "off",
+          "Helper text": "on"
+        },
+        "size": {
+          "x": 256,
+          "y": 94
+        }
+      },
+      {
+        "id": "1:4910",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "on",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 102
+        }
+      },
+      {
+        "id": "1:4920",
+        "props": {
+          "Property 1": "disabled",
+          "Label": "off",
+          "Helper text": "off"
+        },
+        "size": {
+          "x": 256,
+          "y": 74
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4932",
+    "name": "Select",
+    "properties": [
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "filled",
+          "hover",
+          "focused",
+          "disabled"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4933",
+        "props": {
+          "State": "default"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4936",
+        "props": {
+          "State": "hover"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4939",
+        "props": {
+          "State": "focused"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4942",
+        "props": {
+          "State": "filled"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4945",
+        "props": {
+          "State": "disabled"
+        },
+        "size": {
+          "x": 256,
+          "y": 32
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4948",
+    "name": "Select_Label",
+    "properties": [
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "filled",
+          "focused",
+          "hover"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4949",
+        "props": {
+          "State": "default"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4954",
+        "props": {
+          "State": "hover"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4959",
+        "props": {
+          "State": "focused"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4964",
+        "props": {
+          "State": "filled"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      },
+      {
+        "id": "1:4969",
+        "props": {
+          "State": "disabled"
+        },
+        "size": {
+          "x": 256,
+          "y": 56
+        }
+      }
+    ]
+  },
+  {
+    "id": "1:4974",
+    "name": "Select item",
+    "properties": [
+      {
+        "property": "Icon",
+        "values": [
+          "off",
+          "on"
+        ]
+      },
+      {
+        "property": "State",
+        "values": [
+          "default",
+          "disabled",
+          "focused",
+          "hover",
+          "pressed",
+          "selected"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1:4975",
+        "props": {
+          "State": "default",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4978",
+        "props": {
+          "State": "default",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4980",
+        "props": {
+          "State": "hover",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4983",
+        "props": {
+          "State": "hover",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4985",
+        "props": {
+          "State": "focused",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4988",
+        "props": {
+          "State": "focused",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4990",
+        "props": {
+          "State": "pressed",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 99,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4993",
+        "props": {
+          "State": "pressed",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 75,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4995",
+        "props": {
+          "State": "disabled",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 98,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:4998",
+        "props": {
+          "State": "selected",
+          "Icon": "on"
+        },
+        "size": {
+          "x": 115,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:5003",
+        "props": {
+          "State": "disabled",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 74,
+          "y": 32
+        }
+      },
+      {
+        "id": "1:5005",
+        "props": {
+          "State": "selected",
+          "Icon": "off"
+        },
+        "size": {
+          "x": 91,
+          "y": 32
+        }
+      }
+    ]
+  }
+]

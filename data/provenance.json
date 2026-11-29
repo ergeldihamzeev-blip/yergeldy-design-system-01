@@ -1,0 +1,519 @@
+{
+  "sourceFile": "Хамзеев Ергелды Design System.fig",
+  "sha256": "a3a615cf197884a3d88ad5320bd561e8e041ee81adee4d9813e946140e42f238",
+  "nodes": 2968,
+  "types": {
+    "DOCUMENT": 1,
+    "CANVAS": 7,
+    "ROUNDED_RECTANGLE": 161,
+    "TEXT": 584,
+    "SYMBOL": 555,
+    "VECTOR": 1019,
+    "FRAME": 308,
+    "INSTANCE": 316,
+    "ELLIPSE": 17
+  },
+  "styles": {
+    "FILL": 41,
+    "TEXT": 9,
+    "EFFECT": 4,
+    "GRID": 1
+  },
+  "pages": [
+    {
+      "id": "0:1",
+      "name": "Navigation"
+    },
+    {
+      "id": "0:2",
+      "name": "Internal Only Canvas"
+    },
+    {
+      "id": "1:261",
+      "name": "Style"
+    },
+    {
+      "id": "1:3166",
+      "name": "Components"
+    },
+    {
+      "id": "1:4648",
+      "name": "Typography"
+    },
+    {
+      "id": "1:4659",
+      "name": "Colors"
+    },
+    {
+      "id": "1:4703",
+      "name": "Textarea"
+    }
+  ],
+  "componentSets": [
+    {
+      "id": "1:22",
+      "name": "menu_vertical",
+      "properties": [
+        {
+          "property": "Chevron",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        {
+          "property": "Icon",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "Default",
+            "Hover",
+            "focused",
+            "pressed",
+            "Disabled",
+            "Active"
+          ]
+        }
+      ],
+      "variants": 24
+    },
+    {
+      "id": "1:121",
+      "name": "Menu_vertical_inner",
+      "properties": [
+        {
+          "property": "Chevron",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "active",
+            "default",
+            "disabled",
+            "focused",
+            "hover",
+            "pressed"
+          ]
+        }
+      ],
+      "variants": 12
+    },
+    {
+      "id": "1:3172",
+      "name": "Button",
+      "properties": [
+        {
+          "property": "Content",
+          "values": [
+            "icon",
+            "text_icon",
+            "text"
+          ]
+        },
+        {
+          "property": "Size",
+          "values": [
+            "large",
+            "normal"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focused",
+            "hover",
+            "pressed"
+          ]
+        },
+        {
+          "property": "Type",
+          "values": [
+            "outline",
+            "primary",
+            "secondary",
+            "text_btn"
+          ]
+        }
+      ],
+      "variants": 120
+    },
+    {
+      "id": "1:3785",
+      "name": "Checkbox",
+      "properties": [
+        {
+          "property": "Label",
+          "values": [
+            "off",
+            "on"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focused",
+            "hover"
+          ]
+        },
+        {
+          "property": "Status",
+          "values": [
+            "inactive",
+            "active",
+            "Indeterminate"
+          ]
+        }
+      ],
+      "variants": 24
+    },
+    {
+      "id": "1:3906",
+      "name": "Radio",
+      "properties": [
+        {
+          "property": "Label",
+          "values": [
+            "off"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focused",
+            "hovered"
+          ]
+        },
+        {
+          "property": "Status",
+          "values": [
+            "active",
+            "inactive"
+          ]
+        }
+      ],
+      "variants": 8
+    },
+    {
+      "id": "1:3935",
+      "name": "Radio",
+      "properties": [
+        {
+          "property": "Label",
+          "values": [
+            "on"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focused",
+            "hovered"
+          ]
+        },
+        {
+          "property": "Status",
+          "values": [
+            "active",
+            "inactive"
+          ]
+        }
+      ],
+      "variants": 8
+    },
+    {
+      "id": "1:4049",
+      "name": "Switch",
+      "properties": [
+        {
+          "property": "Label",
+          "values": [
+            "off"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "hover",
+            "focused",
+            "disabled"
+          ]
+        },
+        {
+          "property": "Status",
+          "values": [
+            "inactive",
+            "active"
+          ]
+        }
+      ],
+      "variants": 8
+    },
+    {
+      "id": "1:4074",
+      "name": "Switch_label",
+      "properties": [
+        {
+          "property": "Active",
+          "values": [
+            "off",
+            "on"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focus",
+            "hover"
+          ]
+        }
+      ],
+      "variants": 8
+    },
+    {
+      "id": "1:4125",
+      "name": "Textarea",
+      "properties": [
+        {
+          "property": "Helper text",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        {
+          "property": "Label",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        {
+          "property": "Property 1",
+          "values": [
+            "default",
+            "disabled",
+            "filled",
+            "focused",
+            "hover"
+          ]
+        }
+      ],
+      "variants": 20
+    },
+    {
+      "id": "1:4334",
+      "name": "Select item",
+      "properties": [
+        {
+          "property": "Icon",
+          "values": [
+            "off",
+            "on"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focused",
+            "hover",
+            "pressed",
+            "selected"
+          ]
+        }
+      ],
+      "variants": 12
+    },
+    {
+      "id": "1:4380",
+      "name": "Select",
+      "properties": [
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "filled",
+            "hover",
+            "focused",
+            "disabled"
+          ]
+        }
+      ],
+      "variants": 5
+    },
+    {
+      "id": "1:4396",
+      "name": "Select_Label",
+      "properties": [
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "filled",
+            "focused",
+            "hover"
+          ]
+        }
+      ],
+      "variants": 5
+    },
+    {
+      "id": "1:4422",
+      "name": "Select item",
+      "properties": [
+        {
+          "property": "Icon",
+          "values": [
+            "off",
+            "on"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focused",
+            "hover",
+            "pressed",
+            "selected"
+          ]
+        }
+      ],
+      "variants": 12
+    },
+    {
+      "id": "1:4561",
+      "name": "Rating",
+      "properties": [
+        {
+          "property": "Stars",
+          "values": [
+            "1 stars",
+            "2 stars",
+            "3 stars",
+            "4 stars",
+            "5 stars"
+          ]
+        }
+      ],
+      "variants": 5
+    },
+    {
+      "id": "1:4729",
+      "name": "Textarea",
+      "properties": [
+        {
+          "property": "Helper text",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        {
+          "property": "Label",
+          "values": [
+            "on",
+            "off"
+          ]
+        },
+        {
+          "property": "Property 1",
+          "values": [
+            "default",
+            "disabled",
+            "filled",
+            "focused",
+            "hover"
+          ]
+        }
+      ],
+      "variants": 20
+    },
+    {
+      "id": "1:4932",
+      "name": "Select",
+      "properties": [
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "filled",
+            "hover",
+            "focused",
+            "disabled"
+          ]
+        }
+      ],
+      "variants": 5
+    },
+    {
+      "id": "1:4948",
+      "name": "Select_Label",
+      "properties": [
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "filled",
+            "focused",
+            "hover"
+          ]
+        }
+      ],
+      "variants": 5
+    },
+    {
+      "id": "1:4974",
+      "name": "Select item",
+      "properties": [
+        {
+          "property": "Icon",
+          "values": [
+            "off",
+            "on"
+          ]
+        },
+        {
+          "property": "State",
+          "values": [
+            "default",
+            "disabled",
+            "focused",
+            "hover",
+            "pressed",
+            "selected"
+          ]
+        }
+      ],
+      "variants": 12
+    }
+  ],
+  "fonts": [
+    "Inter"
+  ],
+  "variablesFound": false
+}

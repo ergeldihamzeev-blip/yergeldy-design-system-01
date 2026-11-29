@@ -1,0 +1,44 @@
+{
+  "name": "@yergeldy/design-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./tokens.css": "./src/tokens.css",
+    "./components.css": "./src/components.css",
+    "./tokens": "./data/tokens.json",
+    "./catalog": "./data/catalog.json"
+  },
+  "files": [
+    "src",
+    "data",
+    "docs",
+    "AGENTS.md",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/index.js && npm run typecheck && npm test",
+    "preview": "python3 -m http.server 4173",
+    "test:browser": "node tests/browser.mjs",
+    "generate": "python3 scripts/choices.py",
+    "typecheck": "tsc --noEmit --lib es2022,dom src/index.d.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "jsdom": "^31.0.1",
+    "playwright": "^1.65.1",
+    "typescript": "^7.0.2"
+  }
+}

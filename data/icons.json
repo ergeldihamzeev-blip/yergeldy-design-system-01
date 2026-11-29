@@ -1,0 +1,1626 @@
+[
+  {
+    "name": "Phosphor Icons / AirplaneTilt",
+    "id": "1:10",
+    "file": "phosphor-icons-airplanetilt-1-10.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Feather Icons / chevron-down",
+    "id": "1:14",
+    "file": "feather-icons-chevron-down-1-14.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "name": "Feather Icons / chevron-up",
+    "id": "1:16",
+    "file": "feather-icons-chevron-up-1-16.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "name": "Feather Icons / chevron-right",
+    "id": "1:119",
+    "file": "feather-icons-chevron-right-1-119.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "name": "Feather Icons / arrow-up-circle",
+    "id": "1:263",
+    "file": "feather-icons-arrow-up-circle-1-263.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "name": "Phosphor Icons / Recycle",
+    "id": "1:576",
+    "file": "phosphor-icons-recycle-1-576.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretUp",
+    "id": "1:584",
+    "file": "phosphor-icons-caretup-1-584.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretRight",
+    "id": "1:587",
+    "file": "phosphor-icons-caretright-1-587.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretLeft",
+    "id": "1:590",
+    "file": "phosphor-icons-caretleft-1-590.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretDown",
+    "id": "1:593",
+    "file": "phosphor-icons-caretdown-1-593.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretDoubleUp",
+    "id": "1:596",
+    "file": "phosphor-icons-caretdoubleup-1-596.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretDoubleRight",
+    "id": "1:600",
+    "file": "phosphor-icons-caretdoubleright-1-600.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretDoubleLeft",
+    "id": "1:604",
+    "file": "phosphor-icons-caretdoubleleft-1-604.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretDoubleDown",
+    "id": "1:608",
+    "file": "phosphor-icons-caretdoubledown-1-608.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleUp",
+    "id": "1:612",
+    "file": "phosphor-icons-caretcircleup-1-612.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleRight",
+    "id": "1:616",
+    "file": "phosphor-icons-caretcircleright-1-616.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleLeft",
+    "id": "1:620",
+    "file": "phosphor-icons-caretcircleleft-1-620.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleDown",
+    "id": "1:624",
+    "file": "phosphor-icons-caretcircledown-1-624.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleDoubleUp",
+    "id": "1:628",
+    "file": "phosphor-icons-caretcircledoubleup-1-628.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleDoubleRight",
+    "id": "1:633",
+    "file": "phosphor-icons-caretcircledoubleright-1-633.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleDoubleLeft",
+    "id": "1:638",
+    "file": "phosphor-icons-caretcircledoubleleft-1-638.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CaretCircleDoubleDown",
+    "id": "1:643",
+    "file": "phosphor-icons-caretcircledoubledown-1-643.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowUUpRight",
+    "id": "1:648",
+    "file": "phosphor-icons-arrowuupright-1-648.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowUUpLeft",
+    "id": "1:652",
+    "file": "phosphor-icons-arrowuupleft-1-652.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowURightUp",
+    "id": "1:656",
+    "file": "phosphor-icons-arrowurightup-1-656.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowURightDown",
+    "id": "1:660",
+    "file": "phosphor-icons-arrowurightdown-1-660.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowUpRight",
+    "id": "1:664",
+    "file": "phosphor-icons-arrowupright-1-664.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowUpLeft",
+    "id": "1:668",
+    "file": "phosphor-icons-arrowupleft-1-668.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowUp",
+    "id": "1:672",
+    "file": "phosphor-icons-arrowup-1-672.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowULeftUp",
+    "id": "1:676",
+    "file": "phosphor-icons-arrowuleftup-1-676.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowULeftDown",
+    "id": "1:680",
+    "file": "phosphor-icons-arrowuleftdown-1-680.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowUDownRight",
+    "id": "1:684",
+    "file": "phosphor-icons-arrowudownright-1-684.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowUDownLeft",
+    "id": "1:688",
+    "file": "phosphor-icons-arrowudownleft-1-688.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsVertical",
+    "id": "1:692",
+    "file": "phosphor-icons-arrowsvertical-1-692.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareUpRight",
+    "id": "1:697",
+    "file": "phosphor-icons-arrowsquareupright-1-697.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareUpLeft",
+    "id": "1:702",
+    "file": "phosphor-icons-arrowsquareupleft-1-702.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareUp",
+    "id": "1:707",
+    "file": "phosphor-icons-arrowsquareup-1-707.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareRight",
+    "id": "1:712",
+    "file": "phosphor-icons-arrowsquareright-1-712.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareOut",
+    "id": "1:717",
+    "file": "phosphor-icons-arrowsquareout-1-717.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareLeft",
+    "id": "1:722",
+    "file": "phosphor-icons-arrowsquareleft-1-722.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareIn",
+    "id": "1:727",
+    "file": "phosphor-icons-arrowsquarein-1-727.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareDownRight",
+    "id": "1:732",
+    "file": "phosphor-icons-arrowsquaredownright-1-732.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareDownLeft",
+    "id": "1:737",
+    "file": "phosphor-icons-arrowsquaredownleft-1-737.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowSquareDown",
+    "id": "1:742",
+    "file": "phosphor-icons-arrowsquaredown-1-742.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsOutSimple",
+    "id": "1:747",
+    "file": "phosphor-icons-arrowsoutsimple-1-747.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsOutLineVertical",
+    "id": "1:753",
+    "file": "phosphor-icons-arrowsoutlinevertical-1-753.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsOutLineHorizontal",
+    "id": "1:760",
+    "file": "phosphor-icons-arrowsoutlinehorizontal-1-760.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsOutCardinal",
+    "id": "1:767",
+    "file": "phosphor-icons-arrowsoutcardinal-1-767.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsOut",
+    "id": "1:777",
+    "file": "phosphor-icons-arrowsout-1-777.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsLeftRight",
+    "id": "1:787",
+    "file": "phosphor-icons-arrowsleftright-1-787.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsInSimple",
+    "id": "1:793",
+    "file": "phosphor-icons-arrowsinsimple-1-793.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsInLineVertical",
+    "id": "1:799",
+    "file": "phosphor-icons-arrowsinlinevertical-1-799.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsInLineHorizontal",
+    "id": "1:806",
+    "file": "phosphor-icons-arrowsinlinehorizontal-1-806.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsInCardinal",
+    "id": "1:813",
+    "file": "phosphor-icons-arrowsincardinal-1-813.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsIn",
+    "id": "1:823",
+    "file": "phosphor-icons-arrowsin-1-823.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsHorizontal",
+    "id": "1:833",
+    "file": "phosphor-icons-arrowshorizontal-1-833.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsDownUp",
+    "id": "1:838",
+    "file": "phosphor-icons-arrowsdownup-1-838.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsCounterClockwise",
+    "id": "1:844",
+    "file": "phosphor-icons-arrowscounterclockwise-1-844.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowsClockwise",
+    "id": "1:850",
+    "file": "phosphor-icons-arrowsclockwise-1-850.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowRight",
+    "id": "1:856",
+    "file": "phosphor-icons-arrowright-1-856.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineUpRight",
+    "id": "1:860",
+    "file": "phosphor-icons-arrowlineupright-1-860.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineUpLeft",
+    "id": "1:865",
+    "file": "phosphor-icons-arrowlineupleft-1-865.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineUp",
+    "id": "1:870",
+    "file": "phosphor-icons-arrowlineup-1-870.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineRight",
+    "id": "1:875",
+    "file": "phosphor-icons-arrowlineright-1-875.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineLeft",
+    "id": "1:880",
+    "file": "phosphor-icons-arrowlineleft-1-880.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineDownRight",
+    "id": "1:885",
+    "file": "phosphor-icons-arrowlinedownright-1-885.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineDownLeft",
+    "id": "1:890",
+    "file": "phosphor-icons-arrowlinedownleft-1-890.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLineDown",
+    "id": "1:895",
+    "file": "phosphor-icons-arrowlinedown-1-895.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowLeft",
+    "id": "1:900",
+    "file": "phosphor-icons-arrowleft-1-900.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatUp",
+    "id": "1:904",
+    "file": "phosphor-icons-arrowfatup-1-904.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatRight",
+    "id": "1:907",
+    "file": "phosphor-icons-arrowfatright-1-907.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLineUp",
+    "id": "1:910",
+    "file": "phosphor-icons-arrowfatlineup-1-910.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLinesUp",
+    "id": "1:914",
+    "file": "phosphor-icons-arrowfatlinesup-1-914.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLinesRight",
+    "id": "1:919",
+    "file": "phosphor-icons-arrowfatlinesright-1-919.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLinesLeft",
+    "id": "1:924",
+    "file": "phosphor-icons-arrowfatlinesleft-1-924.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLinesDown",
+    "id": "1:929",
+    "file": "phosphor-icons-arrowfatlinesdown-1-929.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLineRight",
+    "id": "1:934",
+    "file": "phosphor-icons-arrowfatlineright-1-934.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLineLeft",
+    "id": "1:938",
+    "file": "phosphor-icons-arrowfatlineleft-1-938.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLineDown",
+    "id": "1:942",
+    "file": "phosphor-icons-arrowfatlinedown-1-942.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatLeft",
+    "id": "1:946",
+    "file": "phosphor-icons-arrowfatleft-1-946.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowFatDown",
+    "id": "1:949",
+    "file": "phosphor-icons-arrowfatdown-1-949.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowUpRight",
+    "id": "1:952",
+    "file": "phosphor-icons-arrowelbowupright-1-952.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowUpLeft",
+    "id": "1:956",
+    "file": "phosphor-icons-arrowelbowupleft-1-956.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowRightUp",
+    "id": "1:961",
+    "file": "phosphor-icons-arrowelbowrightup-1-961.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowRightDown",
+    "id": "1:965",
+    "file": "phosphor-icons-arrowelbowrightdown-1-965.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowRight",
+    "id": "1:969",
+    "file": "phosphor-icons-arrowelbowright-1-969.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowLeftUp",
+    "id": "1:973",
+    "file": "phosphor-icons-arrowelbowleftup-1-973.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowLeftDown",
+    "id": "1:977",
+    "file": "phosphor-icons-arrowelbowleftdown-1-977.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowLeft",
+    "id": "1:981",
+    "file": "phosphor-icons-arrowelbowleft-1-981.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowDownRight",
+    "id": "1:985",
+    "file": "phosphor-icons-arrowelbowdownright-1-985.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowElbowDownLeft",
+    "id": "1:989",
+    "file": "phosphor-icons-arrowelbowdownleft-1-989.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowDownRight",
+    "id": "1:993",
+    "file": "phosphor-icons-arrowdownright-1-993.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowDownLeft",
+    "id": "1:997",
+    "file": "phosphor-icons-arrowdownleft-1-997.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowDown",
+    "id": "1:1001",
+    "file": "phosphor-icons-arrowdown-1-1001.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCounterClockwise",
+    "id": "1:1005",
+    "file": "phosphor-icons-arrowcounterclockwise-1-1005.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowClockwise",
+    "id": "1:1009",
+    "file": "phosphor-icons-arrowclockwise-1-1009.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleUpRight",
+    "id": "1:1013",
+    "file": "phosphor-icons-arrowcircleupright-1-1013.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleUpLeft",
+    "id": "1:1018",
+    "file": "phosphor-icons-arrowcircleupleft-1-1018.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleUp",
+    "id": "1:1023",
+    "file": "phosphor-icons-arrowcircleup-1-1023.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleRight",
+    "id": "1:1028",
+    "file": "phosphor-icons-arrowcircleright-1-1028.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleLeft",
+    "id": "1:1033",
+    "file": "phosphor-icons-arrowcircleleft-1-1033.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleDownRight",
+    "id": "1:1038",
+    "file": "phosphor-icons-arrowcircledownright-1-1038.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleDownLeft",
+    "id": "1:1043",
+    "file": "phosphor-icons-arrowcircledownleft-1-1043.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowCircleDown",
+    "id": "1:1048",
+    "file": "phosphor-icons-arrowcircledown-1-1048.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendUpRight",
+    "id": "1:1053",
+    "file": "phosphor-icons-arrowbendupright-1-1053.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendUpLeft",
+    "id": "1:1057",
+    "file": "phosphor-icons-arrowbendupleft-1-1057.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendRightUp",
+    "id": "1:1061",
+    "file": "phosphor-icons-arrowbendrightup-1-1061.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendRightDown",
+    "id": "1:1065",
+    "file": "phosphor-icons-arrowbendrightdown-1-1065.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendLeftUp",
+    "id": "1:1069",
+    "file": "phosphor-icons-arrowbendleftup-1-1069.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendLeftDown",
+    "id": "1:1073",
+    "file": "phosphor-icons-arrowbendleftdown-1-1073.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendDownRight",
+    "id": "1:1077",
+    "file": "phosphor-icons-arrowbenddownright-1-1077.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendDownLeft",
+    "id": "1:1081",
+    "file": "phosphor-icons-arrowbenddownleft-1-1081.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendDoubleUpRight",
+    "id": "1:1085",
+    "file": "phosphor-icons-arrowbenddoubleupright-1-1085.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowBendDoubleUpLeft",
+    "id": "1:1090",
+    "file": "phosphor-icons-arrowbenddoubleupleft-1-1090.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowArcRight",
+    "id": "1:1095",
+    "file": "phosphor-icons-arrowarcright-1-1095.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArrowArcLeft",
+    "id": "1:1099",
+    "file": "phosphor-icons-arrowarcleft-1-1099.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / YinYang",
+    "id": "1:1103",
+    "file": "phosphor-icons-yinyang-1-1103.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Voicemail",
+    "id": "1:1109",
+    "file": "phosphor-icons-voicemail-1-1109.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Translate",
+    "id": "1:1114",
+    "file": "phosphor-icons-translate-1-1114.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ThumbsUp",
+    "id": "1:1122",
+    "file": "phosphor-icons-thumbsup-1-1122.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ThumbsDown",
+    "id": "1:1126",
+    "file": "phosphor-icons-thumbsdown-1-1126.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Sticker",
+    "id": "1:1130",
+    "file": "phosphor-icons-sticker-1-1130.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / StarHalf",
+    "id": "1:1134",
+    "file": "phosphor-icons-starhalf-1-1134.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Star",
+    "id": "1:1141",
+    "file": "phosphor-icons-star-1-1141.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ShareNetwork",
+    "id": "1:1144",
+    "file": "phosphor-icons-sharenetwork-1-1144.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Share",
+    "id": "1:1151",
+    "file": "phosphor-icons-share-1-1151.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / RssSimple",
+    "id": "1:1156",
+    "file": "phosphor-icons-rsssimple-1-1156.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Rss",
+    "id": "1:1161",
+    "file": "phosphor-icons-rss-1-1161.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Radio",
+    "id": "1:1167",
+    "file": "phosphor-icons-radio-1-1167.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Quotes",
+    "id": "1:1175",
+    "file": "phosphor-icons-quotes-1-1175.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PhoneX",
+    "id": "1:1179",
+    "file": "phosphor-icons-phonex-1-1179.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PhoneSlash",
+    "id": "1:1184",
+    "file": "phosphor-icons-phoneslash-1-1184.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PhoneOutgoing",
+    "id": "1:1189",
+    "file": "phosphor-icons-phoneoutgoing-1-1189.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PhoneIncoming",
+    "id": "1:1194",
+    "file": "phosphor-icons-phoneincoming-1-1194.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PhoneDisconnect",
+    "id": "1:1199",
+    "file": "phosphor-icons-phonedisconnect-1-1199.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PhoneCall",
+    "id": "1:1203",
+    "file": "phosphor-icons-phonecall-1-1203.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Phone",
+    "id": "1:1208",
+    "file": "phosphor-icons-phone-1-1208.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Peace",
+    "id": "1:1211",
+    "file": "phosphor-icons-peace-1-1211.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PaperPlaneTilt",
+    "id": "1:1218",
+    "file": "phosphor-icons-paperplanetilt-1-1218.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PaperPlaneRight",
+    "id": "1:1222",
+    "file": "phosphor-icons-paperplaneright-1-1222.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / PaperPlane",
+    "id": "1:1226",
+    "file": "phosphor-icons-paperplane-1-1226.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / MegaphoneSimple",
+    "id": "1:1230",
+    "file": "phosphor-icons-megaphonesimple-1-1230.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Megaphone",
+    "id": "1:1234",
+    "file": "phosphor-icons-megaphone-1-1234.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / HashStraight",
+    "id": "1:1238",
+    "file": "phosphor-icons-hashstraight-1-1238.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Hash",
+    "id": "1:1244",
+    "file": "phosphor-icons-hash-1-1244.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Export",
+    "id": "1:1250",
+    "file": "phosphor-icons-export-1-1250.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / EnvelopeSimpleOpen",
+    "id": "1:1255",
+    "file": "phosphor-icons-envelopesimpleopen-1-1255.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / EnvelopeSimple",
+    "id": "1:1259",
+    "file": "phosphor-icons-envelopesimple-1-1259.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / EnvelopeOpen",
+    "id": "1:1263",
+    "file": "phosphor-icons-envelopeopen-1-1263.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Envelope",
+    "id": "1:1269",
+    "file": "phosphor-icons-envelope-1-1269.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatText",
+    "id": "1:1275",
+    "file": "phosphor-icons-chattext-1-1275.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatTeardropText",
+    "id": "1:1280",
+    "file": "phosphor-icons-chatteardroptext-1-1280.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatTeardropDots",
+    "id": "1:1285",
+    "file": "phosphor-icons-chatteardropdots-1-1285.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatTeardrop",
+    "id": "1:1291",
+    "file": "phosphor-icons-chatteardrop-1-1291.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatsTeardrop",
+    "id": "1:1294",
+    "file": "phosphor-icons-chatsteardrop-1-1294.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatsCircle",
+    "id": "1:1298",
+    "file": "phosphor-icons-chatscircle-1-1298.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Chats",
+    "id": "1:1302",
+    "file": "phosphor-icons-chats-1-1302.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatDots",
+    "id": "1:1306",
+    "file": "phosphor-icons-chatdots-1-1306.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatCircleText",
+    "id": "1:1312",
+    "file": "phosphor-icons-chatcircletext-1-1312.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatCircleDots",
+    "id": "1:1317",
+    "file": "phosphor-icons-chatcircledots-1-1317.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatCircle",
+    "id": "1:1323",
+    "file": "phosphor-icons-chatcircle-1-1323.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatCenteredText",
+    "id": "1:1326",
+    "file": "phosphor-icons-chatcenteredtext-1-1326.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatCenteredDots",
+    "id": "1:1331",
+    "file": "phosphor-icons-chatcentereddots-1-1331.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ChatCentered",
+    "id": "1:1337",
+    "file": "phosphor-icons-chatcentered-1-1337.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Chat",
+    "id": "1:1340",
+    "file": "phosphor-icons-chat-1-1340.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Broadcast",
+    "id": "1:1343",
+    "file": "phosphor-icons-broadcast-1-1343.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / At",
+    "id": "1:1350",
+    "file": "phosphor-icons-at-1-1350.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / AsteriskSimple",
+    "id": "1:1354",
+    "file": "phosphor-icons-asterisksimple-1-1354.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Asterisk",
+    "id": "1:1361",
+    "file": "phosphor-icons-asterisk-1-1361.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / AddressBook",
+    "id": "1:1366",
+    "file": "phosphor-icons-addressbook-1-1366.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FilePpt",
+    "id": "1:1375",
+    "file": "phosphor-icons-fileppt-1-1375.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FilePng",
+    "id": "1:1383",
+    "file": "phosphor-icons-filepng-1-1383.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FilePlus",
+    "id": "1:1390",
+    "file": "phosphor-icons-fileplus-1-1390.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FilePdf",
+    "id": "1:1396",
+    "file": "phosphor-icons-filepdf-1-1396.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileMinus",
+    "id": "1:1404",
+    "file": "phosphor-icons-fileminus-1-1404.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileLock",
+    "id": "1:1409",
+    "file": "phosphor-icons-filelock-1-1409.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileJsx",
+    "id": "1:1415",
+    "file": "phosphor-icons-filejsx-1-1415.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileJs",
+    "id": "1:1423",
+    "file": "phosphor-icons-filejs-1-1423.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileJpg",
+    "id": "1:1429",
+    "file": "phosphor-icons-filejpg-1-1429.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileImage",
+    "id": "1:1436",
+    "file": "phosphor-icons-fileimage-1-1436.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileHtml",
+    "id": "1:1441",
+    "file": "phosphor-icons-filehtml-1-1441.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileDotted",
+    "id": "1:1452",
+    "file": "phosphor-icons-filedotted-1-1452.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileDoc",
+    "id": "1:1461",
+    "file": "phosphor-icons-filedoc-1-1461.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileCsv",
+    "id": "1:1468",
+    "file": "phosphor-icons-filecsv-1-1468.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileCss",
+    "id": "1:1475",
+    "file": "phosphor-icons-filecss-1-1475.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileCode",
+    "id": "1:1482",
+    "file": "phosphor-icons-filecode-1-1482.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileCloud",
+    "id": "1:1488",
+    "file": "phosphor-icons-filecloud-1-1488.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileAudio",
+    "id": "1:1493",
+    "file": "phosphor-icons-fileaudio-1-1493.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileArrowUp",
+    "id": "1:1499",
+    "file": "phosphor-icons-filearrowup-1-1499.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FileArrowDown",
+    "id": "1:1505",
+    "file": "phosphor-icons-filearrowdown-1-1505.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / File",
+    "id": "1:1511",
+    "file": "phosphor-icons-file-1-1511.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CursorText",
+    "id": "1:1515",
+    "file": "phosphor-icons-cursortext-1-1515.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CopySimple",
+    "id": "1:1520",
+    "file": "phosphor-icons-copysimple-1-1520.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Copy",
+    "id": "1:1524",
+    "file": "phosphor-icons-copy-1-1524.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ClipboardText",
+    "id": "1:1528",
+    "file": "phosphor-icons-clipboardtext-1-1528.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Clipboard",
+    "id": "1:1534",
+    "file": "phosphor-icons-clipboard-1-1534.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Cards",
+    "id": "1:1538",
+    "file": "phosphor-icons-cards-1-1538.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / BriefcaseMetal",
+    "id": "1:1542",
+    "file": "phosphor-icons-briefcasemetal-1-1542.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Briefcase",
+    "id": "1:1548",
+    "file": "phosphor-icons-briefcase-1-1548.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArchiveTray",
+    "id": "1:1554",
+    "file": "phosphor-icons-archivetray-1-1554.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ArchiveBox",
+    "id": "1:1560",
+    "file": "phosphor-icons-archivebox-1-1560.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Archive",
+    "id": "1:1566",
+    "file": "phosphor-icons-archive-1-1566.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ShieldCheck",
+    "id": "1:1571",
+    "file": "phosphor-icons-shieldcheck-1-1571.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Shield",
+    "id": "1:1575",
+    "file": "phosphor-icons-shield-1-1575.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Question",
+    "id": "1:1578",
+    "file": "phosphor-icons-question-1-1578.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / ProhibitInset",
+    "id": "1:1583",
+    "file": "phosphor-icons-prohibitinset-1-1583.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Prohibit",
+    "id": "1:1587",
+    "file": "phosphor-icons-prohibit-1-1587.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Password",
+    "id": "1:1591",
+    "file": "phosphor-icons-password-1-1591.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / LockSimpleOpen",
+    "id": "1:1604",
+    "file": "phosphor-icons-locksimpleopen-1-1604.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / LockSimple",
+    "id": "1:1608",
+    "file": "phosphor-icons-locksimple-1-1608.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / LockOpen",
+    "id": "1:1612",
+    "file": "phosphor-icons-lockopen-1-1612.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / LockLaminatedOpen",
+    "id": "1:1617",
+    "file": "phosphor-icons-locklaminatedopen-1-1617.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / LockLaminated",
+    "id": "1:1624",
+    "file": "phosphor-icons-locklaminated-1-1624.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / LockKeyOpen",
+    "id": "1:1631",
+    "file": "phosphor-icons-lockkeyopen-1-1631.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / LockKey",
+    "id": "1:1637",
+    "file": "phosphor-icons-lockkey-1-1637.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Lock",
+    "id": "1:1643",
+    "file": "phosphor-icons-lock-1-1643.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Keyhole",
+    "id": "1:1648",
+    "file": "phosphor-icons-keyhole-1-1648.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Key",
+    "id": "1:1652",
+    "file": "phosphor-icons-key-1-1652.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Info",
+    "id": "1:1656",
+    "file": "phosphor-icons-info-1-1656.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / FingerprintSimple",
+    "id": "1:1661",
+    "file": "phosphor-icons-fingerprintsimple-1-1661.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Fingerprint",
+    "id": "1:1669",
+    "file": "phosphor-icons-fingerprint-1-1669.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Detective",
+    "id": "1:1678",
+    "file": "phosphor-icons-detective-1-1678.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CircleWavyWarning",
+    "id": "1:1685",
+    "file": "phosphor-icons-circlewavywarning-1-1685.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CircleWavyQuestion",
+    "id": "1:1690",
+    "file": "phosphor-icons-circlewavyquestion-1-1690.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CircleWavyCheck",
+    "id": "1:1695",
+    "file": "phosphor-icons-circlewavycheck-1-1695.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / CircleWavy",
+    "id": "1:1699",
+    "file": "phosphor-icons-circlewavy-1-1699.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / WarningOctagon",
+    "id": "1:1702",
+    "file": "phosphor-icons-warningoctagon-1-1702.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / WarningCircle",
+    "id": "1:1707",
+    "file": "phosphor-icons-warningcircle-1-1707.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Phosphor Icons / Warning",
+    "id": "1:1712",
+    "file": "phosphor-icons-warning-1-1712.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "name": "Feather Icons / check",
+    "id": "1:3759",
+    "file": "feather-icons-check-1-3759.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "name": "Feather Icons / square",
+    "id": "1:3761",
+    "file": "feather-icons-square-1-3761.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "name": "Feather Icons / circle",
+    "id": "1:3763",
+    "file": "feather-icons-circle-1-3763.svg",
+    "width": 24,
+    "height": 24
+  }
+]
